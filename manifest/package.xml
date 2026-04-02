@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Package xmlns="http://soap.sforce.com/2006/04/metadata">
+
+    <!-- Agentforce Agent -->
+    <types>
+        <members>Kids_Companion</members>
+        <name>Bot</name>
+    </types>
+
+    <!-- Flows -->
+    <types>
+        <members>Get_Kids_Details</members>
+        <members>Kids_Load_Bookings</members>
+        <members>Kids_Get_Experience_Details</members>
+        <name>Flow</name>
+    </types>
+
+    <!-- Custom Object (includes fields) -->
+    <types>
+        <members>Experience__c</members>
+        <name>CustomObject</name>
+    </types>
+
+    <!-- Optional: Retrieve individual fields explicitly (if needed) -->
+    <types>
+        <members>Experience__c.Name</members>
+        <members>Experience__c.Description__c</members>
+        <members>Experience__c.Duration__c</members>
+        <members>Experience__c.What_to_Bring__c</members>
+        <members>Experience__c.What_to_Wear__c</members>
+        <members>Experience__c.Fun_Fact__c</members>
+        <name>CustomField</name>
+    </types>
+
+    <version>66.0</version>
+</Package>
